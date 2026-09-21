@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
-import { Righteous } from "next/font/google";
+import { Righteous, Inter } from "next/font/google";
 import "./globals.css";
 import { SmoothCursor } from "@/components/ui/smooth-cursor";
+
 const righteous = Righteous({
   variable: "--font-righteous",
   weight: ["400"],
+  subsets: ["latin"],
+});
+
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
@@ -24,7 +30,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${righteous.variable} font-sans antialiased text-white bg-dark cursor-none`}
+        className={`${righteous.variable} ${inter.variable} font-sans antialiased text-white bg-dark cursor-none`}
       >
         <SmoothCursor />
         {children}

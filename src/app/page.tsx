@@ -1,8 +1,8 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
-import CTA from "@/components/CTA";
+import Ticker from "@/components/Ticker";
 import SplitSection from "@/components/SplitSection";
-import Mission from "@/components/Mission";
+import Features from "@/components/Features";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -10,8 +10,8 @@ export default function Home() {
     <main className="relative min-h-screen overflow-hidden">
       <Navbar />
       <Hero />
-      <CTA />
-      <Mission />
+      <Ticker />
+      <Features />
       <SplitSection />
       <Footer />
     </main>

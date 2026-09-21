@@ -1,11 +1,11 @@
 "use client";
 import React from "react";
 import { motion } from "framer-motion";
-import { IoFootsteps, IoArrowForwardCircleOutline } from "react-icons/io5";
+import { IoFootsteps } from "react-icons/io5";
 
 export default function Hero() {
     return (
-        <section className="relative h-screen min-h-[700px] flex flex-col justify-center items-center text-center overflow-hidden">
+        <section className="relative h-screen min-h-[650px] max-h-[1080px] flex flex-col justify-between items-center text-center overflow-hidden px-6 pt-24 pb-12">
             <video
                 autoPlay
                 loop
@@ -15,38 +15,49 @@ export default function Hero() {
             >
                 <source src="/workoutmp4.mp4" type="video/mp4" />
             </video>
-            <div className="absolute inset-0 bg-gradient-to-b from-black/40 to-black/80 z-0" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/90 z-0" />
 
-            <div className="relative z-10 w-full px-4">
+            {/* Spacer */}
+            <div className="h-6"></div>
+
+            <div className="relative z-10 max-w-[900px] mx-auto flex flex-col items-center justify-center">
                 <motion.h1
-                    className="text-[3.5rem] md:text-[4rem] lg:text-[6.5rem] leading-[0.9] mb-[40px] md:mb-[60px] drop-shadow-[0_4px_20px_rgba(0,0,0,0.3)]"
+                    className="font-display text-[3.2rem] sm:text-[3.5rem] md:text-[4.5rem] lg:text-[5.5rem] leading-[0.95] text-white mb-16 drop-shadow-[0_4px_20px_rgba(0,0,0,0.5)]"
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
                 >
                     Your health, your<br />fitness, your life.
                 </motion.h1>
-            </div>
-            <div className="absolute bottom-[40px] z-10 w-full px-4 flex justify-center">
-                <motion.div
-                    className="flex w-full md:w-1/2 bg-[#1e1e1e]/60 backdrop-blur-md rounded-[50px] p-[15px] md:p-[20px] justify-center items-center"
-                    initial={{ opacity: 0, scale: 0.95 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 0.6, delay: 0.5, ease: "easeOut" }}
+
+                <motion.p
+                    className="text-gray-300 font-sans text-base sm:text-lg md:text-xl max-w-[600px] opacity-90 leading-relaxed font-normal"
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.8, delay: 0.35, ease: "easeOut" }}
                 >
-                    <a
-                        href="#cta"
-                        onClick={(e) => {
-                            e.preventDefault();
-                            document.getElementById('cta')?.scrollIntoView({ behavior: 'smooth' });
-                        }}
-                        className="flex w-full gap-3 items-center justify-center h-[48px] md:h-[60px] rounded-[50px] text-[14px] md:text-[18px] font-semibold uppercase tracking-[0.05em] bg-primary text-white transition-transform hover:-translate-y-0.5 hover:opacity-90"
-                    >
-                        Start Training
-                        <IoFootsteps size={28} />
-                    </a>
-                </motion.div>
+                    Gamified workouts, personalized tracking, and curated plans designed to keep you moving.
+                </motion.p>
             </div>
+
+            <motion.div
+                initial={{ opacity: 0, scale: 0.95 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.6, delay: 0.5, ease: "easeOut" }}
+                className="relative z-10 flex justify-center w-full"
+            >
+                <a
+                    href="#cta"
+                    onClick={(e) => {
+                        e.preventDefault();
+                        document.getElementById('cta')?.scrollIntoView({ behavior: 'smooth' });
+                    }}
+                    className="inline-flex items-center justify-center gap-3 h-14 md:h-16 w-full max-w-[320px] md:max-w-[400px] px-10 md:px-16 rounded-full font-sans text-base md:text-lg font-bold uppercase tracking-wider bg-[#2563eb] text-white transition-all hover:scale-105 hover:bg-[#1d4ed8] shadow-[0_0_30px_rgba(37,99,235,0.4)]"
+                >
+                    Start Training
+                    <IoFootsteps size={24} />
+                </a>
+            </motion.div>
         </section>
     );
 }

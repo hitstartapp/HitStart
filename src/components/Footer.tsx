@@ -1,75 +1,71 @@
 "use client";
 import React from "react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
+import { IoLogoInstagram, IoLogoFacebook, IoLogoTwitter } from "react-icons/io5";
 
 export default function Footer() {
     return (
-        <footer
-            className="relative pt-[150px] bg-cover bg-[center_bottom] flex flex-col justify-end min-h-[500px]"
-            style={{ backgroundImage: "url('https://images.unsplash.com/photo-1461896836934-ffe607fa8211?auto=format&fit=crop&q=80&w=2000')" }}
-        >
-            <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-black/20" />
-
-            <div className="relative z-10 px-[20px] pb-[30px] md:px-[40px]">
-                <motion.div
-                    className="flex flex-col md:flex-row justify-between mb-[120px] font-mono text-[10px] leading-[1.6] text-[#ccc] gap-[20px] md:gap-0"
-                    initial={{ opacity: 0 }}
-                    whileInView={{ opacity: 1 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 1 }}
-                >
-                    <div className="flex flex-col gap-[30px]">
-                        <div className="flex flex-col gap-1">
-                            <span className="capitalize text-white font-bold">Email:</span>
-                            <a href="mailto:upport@hitstart.in" className="text-[#ccc] underline decoration-white/20 hover:text-white transition-colors">
-                                support@hitstart.in
+        <footer className="relative bg-[#050505] text-white pt-20 pb-12 px-6 md:px-16 border-t border-white/10 overflow-hidden font-sans">
+            <div className="max-w-[1200px] mx-auto relative z-10">
+                {/* Top Section */}
+                <div className="grid grid-cols-1 md:grid-cols-4 gap-12 pb-16 border-b border-white/10">
+                    {/* Brand Column */}
+                    <div className="md:col-span-2 flex flex-col items-start gap-4">
+                        <Link href="#" className="flex items-center gap-3 text-2xl font-display font-bold">
+                            <Image src="/appicon.png" alt="HitStart Icon" width={36} height={36} className="object-contain" />
+                            HitStart
+                        </Link>
+                        <p className="text-gray-400 text-sm max-w-[320px]">
+                            Leveling up your daily fitness and wellness routine through gamified tracking and curated plans.
+                        </p>
+                        <div className="flex gap-4 mt-2">
+                            <a href="#" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/10 transition-colors">
+                                <IoLogoInstagram size={18} />
+                            </a>
+                            <a href="#" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/10 transition-colors">
+                                <IoLogoTwitter size={18} />
+                            </a>
+                            <a href="#" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/10 transition-colors">
+                                <IoLogoFacebook size={18} />
                             </a>
                         </div>
-                        <div className="flex flex-col gap-1">
-                            <span className="capitalize text-white font-bold">Mobile:</span>
-                            +91-92390-45109
-                        </div>
                     </div>
 
-                    <div className="flex flex-col gap-[30px]">
-                        <div className="flex flex-col gap-1">
-                            <span className="capitalize text-white font-bold">Socials</span>
-                            <div className="flex gap-[12px] mt-1">
-                                <a href="#" className="w-[18px] h-[18px] text-white flex items-center justify-center hover:opacity-70 transition-opacity">
-                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.209-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" /></svg>
-                                </a>
-                                <a href="#" className="w-[18px] h-[18px] text-white flex items-center justify-center hover:opacity-70 transition-opacity">
-                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>
-                                </a>
-                                <a href="#" className="w-[18px] h-[18px] text-white flex items-center justify-center hover:opacity-70 transition-opacity">
-                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" /></svg>
-                                </a>
-                            </div>
-                        </div>
-                        <div className="flex flex-col gap-1">
-                            <span className="capitalize text-white font-bold">Legal</span>
-                            <div className="flex flex-col gap-2 mt-1">
-                                <Link href="/privacy" className="text-[#ccc] hover:text-white transition-colors">Privacy</Link>
-                                <Link href="/terms" className="text-[#ccc] hover:text-white transition-colors">Terms</Link>
-                                <Link href="/cancellation-refund" className="text-[#ccc] hover:text-white transition-colors">Cancellation & Refund</Link>
-                            </div>
-                            <div className="mt-4 text-[#888]">
-                                © 2026 HitStart | All Rights Reserved
-                            </div>
-                        </div>
+                    {/* Navigation */}
+                    <div className="flex flex-col gap-3 text-sm">
+                        <span className="font-bold text-white uppercase text-xs tracking-wider mb-1">Product</span>
+                        <a href="#features" className="text-gray-400 hover:text-white transition-colors">Features</a>
+                        <a href="#cta" className="text-gray-400 hover:text-white transition-colors">Download App</a>
+                        <a href="#story" className="text-gray-400 hover:text-white transition-colors">Our Story</a>
                     </div>
-                </motion.div>
 
-                <motion.h1
-                    className="text-[12vw] md:text-[9vw] leading-[0.85] tracking-[-0.05em] m-0 text-white break-words md:whitespace-nowrap mt-[20px] md:mt-0"
-                    initial={{ opacity: 0, scale: 0.9, y: 50 }}
-                    whileInView={{ opacity: 1, scale: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 1, ease: "easeOut", delay: 0.2 }}
-                >
-                    Transforming <br className="md:hidden" /> health.
-                </motion.h1>
+                    {/* Contact & Legal */}
+                    <div className="flex flex-col gap-3 text-sm">
+                        <span className="font-bold text-white uppercase text-xs tracking-wider mb-1">Contact & Legal</span>
+                        <a href="mailto:support@hitstart.in" className="text-gray-400 hover:text-white transition-colors">support@hitstart.in</a>
+                        <Link href="/privacy" className="text-gray-400 hover:text-white transition-colors">Privacy Policy</Link>
+                        <Link href="/terms" className="text-gray-400 hover:text-white transition-colors">Terms of Service</Link>
+                    </div>
+                </div>
+
+                {/* Bottom Statement & Copyright */}
+                <div className="pt-12 flex flex-col md:flex-row justify-between items-start md:items-end gap-6">
+                    <motion.h2
+                        className="font-display text-[10vw] md:text-[6vw] leading-[0.9] text-white tracking-tight"
+                        initial={{ opacity: 0, y: 30 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.8 }}
+                    >
+                        Transforming health.
+                    </motion.h2>
+
+                    <div className="text-xs text-gray-500 font-sans whitespace-nowrap">
+                        © 2026 HitStart. All Rights Reserved.
+                    </div>
+                </div>
             </div>
         </footer>
     );
