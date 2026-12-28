@@ -37,8 +37,8 @@ export default function Footer() {
                     <div className="flex flex-col gap-3 text-sm">
                         <span className="font-bold text-white uppercase text-xs tracking-wider mb-1">Product</span>
                         <a href="#features" className="text-gray-400 hover:text-white transition-colors">Features</a>
+                        <a href="#explore" className="text-gray-400 hover:text-white transition-colors">Explore App</a>
                         <a href="#cta" className="text-gray-400 hover:text-white transition-colors">Download App</a>
-                        <a href="#story" className="text-gray-400 hover:text-white transition-colors">Our Story</a>
                     </div>
 
                     {/* Contact & Legal */}
@@ -47,6 +47,8 @@ export default function Footer() {
                         <a href="mailto:support@hitstart.in" className="text-gray-400 hover:text-white transition-colors">support@hitstart.in</a>
                         <Link href="/privacy" className="text-gray-400 hover:text-white transition-colors">Privacy Policy</Link>
                         <Link href="/terms" className="text-gray-400 hover:text-white transition-colors">Terms of Service</Link>
+                        <Link href="/cancellation-refund" className="text-gray-400 hover:text-white transition-colors">Cancellation &amp; Refund</Link>
+                        <Link href="/delete-account" className="text-gray-400 hover:text-white transition-colors">Delete Account</Link>
                     </div>
                 </div>
 

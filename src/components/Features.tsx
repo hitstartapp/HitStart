@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { IoLogoApple, IoLogoGooglePlaystore, IoInformationCircle } from "react-icons/io5";
+import AppShowcase from "@/components/AppShowcase";
 
 export default function Features() {
     const [showNotification, setShowNotification] = useState(false);
@@ -50,15 +51,15 @@ export default function Features() {
                         <div className="relative z-20 md:w-[55%]">
                             <h3 className="text-white text-3xl md:text-4xl font-display mb-3">Gamified Experience</h3>
                             <p className="text-slate-300 text-lg font-sans">
-                                Earn coins, collect XP, and build streaks every time you complete a workout.
+                                Earn coins, XP, streaks, ranks, and badges with every workout—and redeem coins for discounts on plans.
                             </p>
                         </div>
                         <div className="absolute right-[-10%] md:right-[-5%] bottom-[-25%] md:bottom-[-35%] w-[75%] md:w-[50%] transition-transform duration-700 group-hover:translate-y-[-20px] z-10">
                             <Image
-                                src="/Screenshot6.jpg"
+                                src="/screenshots/rewards/rewards1.JPG"
                                 alt="Gamified Experience"
                                 width={500}
-                                height={1083}
+                                height={1057}
                                 className="rounded-[32px] shadow-2xl border border-white/10 rotate-[-4deg]"
                             />
                         </div>
@@ -75,15 +76,15 @@ export default function Features() {
                         <div className="relative z-20 max-w-[280px]">
                             <h3 className="text-white text-3xl md:text-4xl font-display mb-3">Curated Plans</h3>
                             <p className="text-purple-200/80 text-lg font-sans">
-                                Access expert workout and meal plans tailored to your goals.
+                                Guided workouts and meal plans tailored to your goals—complete with a built-in grocery list.
                             </p>
                         </div>
                         <div className="absolute right-[-20%] md:right-[-15%] top-[40%] md:top-[35%] w-[100%] md:w-[90%] transition-transform duration-700 group-hover:translate-y-[-20px] z-10">
                             <Image
-                                src="/Screenshot3.jpg"
+                                src="/screenshots/meal/mealplan.JPG"
                                 alt="Curated Plans"
                                 width={500}
-                                height={1083}
+                                height={1057}
                                 className="rounded-[32px] shadow-2xl border border-white/10 rotate-[3deg]"
                             />
                         </div>
@@ -100,21 +101,21 @@ export default function Features() {
                         <div className="relative z-20 max-w-[280px]">
                             <h3 className="text-white text-3xl md:text-4xl font-display mb-3">Track Everything</h3>
                             <p className="text-emerald-300/80 text-lg font-sans">
-                                Monitor your weight, water intake, and personal records easily in a single app.
+                                Track 7D, 15D &amp; 30D weight trends, daily hydration goals, and smart workout reminders.
                             </p>
                         </div>
                         <div className="absolute right-[-10%] md:right-[-40%] top-[40%] md:top-[10%] w-[100%] md:w-[90%] transition-transform duration-700 group-hover:translate-y-[-20px] z-10">
                             <Image
-                                src="/Screenshot1.jpg"
-                                alt="Curated Plans"
-                                width={300}
-                                height={1083}
+                                src="/screenshots/tracking/weight.JPG"
+                                alt="Track Everything"
+                                width={500}
+                                height={1059}
                                 className="rounded-[32px] shadow-2xl border border-white/10 rotate-[3deg]"
                             />
                         </div>
                     </motion.div>
 
-                    {/* Box 4 (Wide) - Social & Community */}
+                    {/* Box 4 (Wide) - Home & Roadmap */}
                     <motion.div
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
@@ -123,27 +124,27 @@ export default function Features() {
                         className="col-span-1 md:col-span-7 bg-gradient-to-br from-[#1e3a8a] to-[#0a192f] border border-white/5 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] rounded-[32px] p-8 md:p-12 relative overflow-hidden flex flex-col min-h-[450px] md:min-h-[550px] group"
                     >
                         <div className="relative z-20 md:w-[55%]">
-                            <h3 className="text-white text-3xl md:text-4xl font-display mb-3">Social & Community</h3>
+                            <h3 className="text-white text-3xl md:text-4xl font-display mb-3">Home &amp; Roadmap</h3>
                             <p className="text-blue-200/80 text-lg font-sans">
-                                Compete with friends, climb the leaderboard, and stay motivated together.
+                                Stay on top of today&apos;s plan and watch your 6-week level roadmap unlock day by day.
                             </p>
                         </div>
                         <div className="absolute right-[-2%] bottom-[-15%] md:bottom-[-24%] flex gap-6 w-[100%] md:w-[75%] transition-transform duration-700 group-hover:translate-y-[-20px] z-10">
                             <div className="w-[50%] translate-y-16">
                                 <Image
-                                    src="/Screenshot2.jpg"
-                                    alt="Community"
+                                    src="/screenshots/home/home.JPG"
+                                    alt="HitStart Home Dashboard"
                                     width={400}
-                                    height={866}
+                                    height={846}
                                     className="rounded-[32px] shadow-2xl border border-white/10"
                                 />
                             </div>
                             <div className="w-[50%]">
                                 <Image
-                                    src="/Screenshot5.jpg"
-                                    alt="Leaderboard"
+                                    src="/screenshots/progress_map/progressmap.JPG"
+                                    alt="HitStart Progress Roadmap"
                                     width={400}
-                                    height={866}
+                                    height={846}
                                     className="rounded-[32px] shadow-2xl border border-[#2563eb]/30"
                                 />
                             </div>
@@ -159,16 +160,25 @@ export default function Features() {
                     whileInView={{ opacity: 1, y: 0, scale: 1 }}
                     viewport={{ once: true, margin: "-100px" }}
                     transition={{ duration: 0.8, ease: "easeOut" }}
-                    className="mt-24 md:mt-32 relative z-10 w-full max-w-[900px] mx-auto"
+                    className="mt-24 md:mt-32 relative z-10 w-full max-w-[900px] mx-auto scroll-mt-16"
                 >
+                    <div className="flex flex-col items-center text-center mb-10">
+                        <span className="text-xs uppercase tracking-[0.2em] text-blue-400 font-semibold mb-3">
+                            Get Started
+                        </span>
+                        <h3 className="font-display text-[2.2rem] md:text-[3.2rem] leading-[1.05] text-white">
+                            Ready to start?
+                        </h3>
+                    </div>
+
                     {/* Glowing background */}
-                    <div className="absolute inset-0 bg-gradient-to-r from-blue-600/20 via-purple-600/20 to-blue-600/20 blur-[80px] rounded-full z-0"></div>
+                    <div className="absolute inset-x-0 bottom-0 h-[75%] bg-gradient-to-r from-blue-600/20 via-purple-600/20 to-blue-600/20 blur-[80px] rounded-full z-0"></div>
 
                     {/* Glassmorphism Container */}
                     <div className="relative z-10 bg-[#0f172a]/40 backdrop-blur-xl border border-white/10 shadow-[0_0_80px_rgba(0,0,0,0.5)] rounded-[40px] p-10 md:p-14 flex flex-col items-center text-center">
 
                         <p className="text-[20px] md:text-[26px] font-display text-white max-w-[500px] mb-2">
-                            Get HitStart for iOS and Android to begin.
+                            Get HitStart for iOS and Android today.
                         </p>
 
                         <div className="flex gap-[16px] md:gap-[24px] justify-center flex-col md:flex-row items-center mt-10 md:mt-12 relative w-full">
@@ -207,6 +217,9 @@ export default function Features() {
                         </div>
                     </div>
                 </motion.div>
+
+                {/* Interactive Tabbed Showcase for All 16 App Screens */}
+                <AppShowcase />
             </motion.div>
         </section>
     );

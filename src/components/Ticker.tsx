@@ -4,8 +4,8 @@ import { motion } from "framer-motion";
 
 export default function Ticker() {
   const words = [
-    "GAMIFIED WORKOUTS", "CURATED PLANS", "DAILY REWARDS", "COMMUNITY CHALLENGES",
-    "TRACK EVERYTHING", "LEVEL UP", "STAY CONSISTENT", "EARN BADGES"
+    "GAMIFIED WORKOUTS", "CURATED PLANS", "REWARDS WRAPPED", "WEIGHT INSIGHTS",
+    "TRACK EVERYTHING", "SMART REMINDERS", "SHARE PROGRESS", "EARN BADGES"
   ];
 
   // Repeat enough to scroll infinitely smoothly

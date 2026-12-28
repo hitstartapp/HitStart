@@ -4,7 +4,7 @@ export default function TermsPage() {
     return (
         <main className="min-h-screen pt-32 pb-16 px-6 max-w-4xl mx-auto flex flex-col gap-8 text-white font-sans">
             <h1 className="text-4xl md:text-6xl font-bold tracking-tight">Terms of Service</h1>
-            <p className="text-[#ccc] text-sm -mt-6">Last Updated: 12 Dec, 2025</p>
+            <p className="text-[#ccc] text-sm -mt-6">Last Updated: 28 Dec, 2026</p>
 
             <div className="prose prose-invert prose-lg max-w-none text-[#e0e0e0]">
                 <p>
@@ -26,7 +26,8 @@ export default function TermsPage() {
                 <p>To use HitStart, you must create an account using:</p>
                 <ul className="list-disc pl-6 space-y-1 my-4">
                     <li>Google authentication</li>
-                    <li>Other required information</li>
+                    <li>Sign in with Apple (on iOS)</li>
+                    <li>Other required profile information</li>
                 </ul>
                 <p>You are responsible for:</p>
                 <ul className="list-disc pl-6 space-y-1 my-4">
@@ -48,10 +49,9 @@ export default function TermsPage() {
                 <h2 className="text-2xl font-semibold mt-10 mb-4 text-white">4. Gamification & Progression</h2>
                 <p>HitStart includes:</p>
                 <ul className="list-disc pl-6 space-y-1 my-4">
-                    <li>Levels</li>
-                    <li>Badges</li>
-                    <li>Challenges</li>
-                    <li>Rewards system</li>
+                    <li>XP, streaks, and levels</li>
+                    <li>Ranks and badges</li>
+                    <li>In-app coins (which have no cash value and may only be redeemed for eligible in-app plan discounts)</li>
                 </ul>
                 <p>These are for motivation only and do not represent medical standards.</p>
 
@@ -66,11 +66,12 @@ export default function TermsPage() {
                 </ul>
 
                 <h2 className="text-2xl font-semibold mt-10 mb-4 text-white">6. Payments & Monetization</h2>
-                <p>For (in-app purchases, or ads), the following applies:</p>
+                <p>For in-app purchases of workout and meal plans (processed through the Apple App Store or Google Play and managed via RevenueCat), the following applies:</p>
                 <ul className="list-disc pl-6 space-y-1 my-4">
-                    <li>Pricing will be displayed clearly</li>
-                    <li>Purchases are non-refundable unless required by law</li>
-                    <li>Features may change or evolve</li>
+                    <li>Pricing is displayed clearly prior to purchase</li>
+                    <li>Eligible in-app coins may be applied toward supported plan discounts</li>
+                    <li>Purchases are generally non-refundable unless required by law or approved under the respective app store&apos;s refund policy</li>
+                    <li>Features, plans, and pricing may change or evolve over time</li>
                 </ul>
 
                 <h2 className="text-2xl font-semibold mt-10 mb-4 text-white">7. Termination</h2>
@@ -80,7 +81,7 @@ export default function TermsPage() {
                     <li>Engage in harmful behaviour</li>
                     <li>Attempt to misuse data or systems</li>
                 </ul>
-                <p>You may delete your account anytime.</p>
+                <p>You may request deletion of your account anytime directly within the App settings or by contacting <a href="mailto:support@hitstart.in" className="text-primary hover:underline">support@hitstart.in</a>.</p>
 
                 <h2 className="text-2xl font-semibold mt-10 mb-4 text-white">8. Limitation of Liability</h2>
                 <p>To the fullest extent permitted by law:</p>
