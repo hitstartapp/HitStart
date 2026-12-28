@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Righteous, Inter } from "next/font/google";
 import "./globals.css";
 import { SmoothCursor } from "@/components/ui/smooth-cursor";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const righteous = Righteous({
   variable: "--font-righteous",
@@ -34,6 +36,8 @@ export default function RootLayout({
       >
         <SmoothCursor />
         {children}
+        <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
