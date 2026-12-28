@@ -3,7 +3,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { IoLogoInstagram, IoLogoFacebook, IoLogoTwitter } from "react-icons/io5";
+import { IoLogoInstagram } from "react-icons/io5";
 
 export default function Footer() {
     return (
@@ -21,14 +21,15 @@ export default function Footer() {
                             Leveling up your daily fitness and wellness routine through gamified tracking and curated plans.
                         </p>
                         <div className="flex gap-4 mt-2">
-                            <a href="#" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/10 transition-colors">
+                            <a
+                                href="https://www.instagram.com/hitstart_app/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Follow HitStart on Instagram"
+                                className="inline-flex items-center gap-2 px-4 h-10 rounded-full bg-white/5 border border-white/10 text-gray-300 hover:text-white hover:bg-white/10 transition-colors text-sm"
+                            >
                                 <IoLogoInstagram size={18} />
-                            </a>
-                            <a href="#" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/10 transition-colors">
-                                <IoLogoTwitter size={18} />
-                            </a>
-                            <a href="#" className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/10 transition-colors">
-                                <IoLogoFacebook size={18} />
+                                <span>@hitstart_app</span>
                             </a>
                         </div>
                     </div>
